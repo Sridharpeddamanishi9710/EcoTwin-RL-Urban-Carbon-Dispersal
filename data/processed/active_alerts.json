@@ -1,0 +1,522 @@
+[
+    {
+        "alert_id": "A001",
+        "location": "shivajinagar",
+        "event_type": "traffic_emission",
+        "severity": "high",
+        "emission_multiplier": 2.0,
+        "entities": [
+            {
+                "text": "shivajinagar",
+                "label": "LOCATION"
+            },
+            {
+                "text": "traffic",
+                "label": "EVENT"
+            }
+        ],
+        "duration_hrs": 2
+    },
+    {
+        "alert_id": "A002",
+        "location": "pimpri",
+        "event_type": "industrial_emission",
+        "severity": "high",
+        "emission_multiplier": 2.0,
+        "entities": [
+            {
+                "text": "industrial smoke",
+                "label": "EVENT"
+            },
+            {
+                "text": "pimpri",
+                "label": "LOCATION"
+            }
+        ],
+        "duration_hrs": 2
+    },
+    {
+        "alert_id": "A003",
+        "location": "hinjewadi",
+        "event_type": "traffic_emission",
+        "severity": "low",
+        "emission_multiplier": 1.2,
+        "entities": [
+            {
+                "text": "traffic",
+                "label": "EVENT"
+            },
+            {
+                "text": "hinjewadi",
+                "label": "LOCATION"
+            }
+        ],
+        "duration_hrs": 2
+    },
+    {
+        "alert_id": "A004",
+        "location": "chakan",
+        "event_type": "fire",
+        "severity": "low",
+        "emission_multiplier": 1.2,
+        "entities": [
+            {
+                "text": "fire",
+                "label": "EVENT"
+            },
+            {
+                "text": "chakan",
+                "label": "LOCATION"
+            }
+        ],
+        "duration_hrs": 2
+    },
+    {
+        "alert_id": "A005",
+        "location": "swargate",
+        "event_type": "traffic_emission",
+        "severity": "high",
+        "emission_multiplier": 2.0,
+        "entities": [
+            {
+                "text": "swargate",
+                "label": "LOCATION"
+            },
+            {
+                "text": "traffic",
+                "label": "EVENT"
+            }
+        ],
+        "duration_hrs": 2
+    },
+    {
+        "alert_id": "A006",
+        "location": "wakad",
+        "event_type": "construction_dust",
+        "severity": "low",
+        "emission_multiplier": 1.2,
+        "entities": [
+            {
+                "text": "wakad",
+                "label": "LOCATION"
+            },
+            {
+                "text": "construction",
+                "label": "EVENT"
+            }
+        ],
+        "duration_hrs": 2
+    },
+    {
+        "alert_id": "A007",
+        "location": "baner",
+        "event_type": "construction_dust",
+        "severity": "low",
+        "emission_multiplier": 1.2,
+        "entities": [
+            {
+                "text": "baner",
+                "label": "LOCATION"
+            },
+            {
+                "text": "construction",
+                "label": "EVENT"
+            }
+        ],
+        "duration_hrs": 2
+    },
+    {
+        "alert_id": "A008",
+        "location": "hadapsar",
+        "event_type": "air_pollution",
+        "severity": "low",
+        "emission_multiplier": 1.2,
+        "entities": [
+            {
+                "text": "hadapsar",
+                "label": "LOCATION"
+            }
+        ],
+        "duration_hrs": 2
+    },
+    {
+        "alert_id": "A009",
+        "location": "bhosari",
+        "event_type": "air_pollution",
+        "severity": "low",
+        "emission_multiplier": 1.2,
+        "entities": [
+            {
+                "text": "bhosari",
+                "label": "LOCATION"
+            }
+        ],
+        "duration_hrs": 2
+    },
+    {
+        "alert_id": "A010",
+        "location": "kothrud",
+        "event_type": "traffic_emission",
+        "severity": "high",
+        "emission_multiplier": 2.0,
+        "entities": [
+            {
+                "text": "kothrud",
+                "label": "LOCATION"
+            },
+            {
+                "text": "traffic",
+                "label": "EVENT"
+            }
+        ],
+        "duration_hrs": 2
+    },
+    {
+        "alert_id": "A011",
+        "location": "taloja",
+        "event_type": "chemical_leak",
+        "severity": "high",
+        "emission_multiplier": 2.0,
+        "entities": [
+            {
+                "text": "chemical leak",
+                "label": "EVENT"
+            },
+            {
+                "text": "taloja",
+                "label": "LOCATION"
+            },
+            {
+                "text": "mumbai",
+                "label": "GPE"
+            }
+        ],
+        "duration_hrs": 2
+    },
+    {
+        "alert_id": "A012",
+        "location": "chinchwad",
+        "event_type": "construction_dust",
+        "severity": "low",
+        "emission_multiplier": 1.2,
+        "entities": [
+            {
+                "text": "chinchwad",
+                "label": "LOCATION"
+            }
+        ],
+        "duration_hrs": 2
+    },
+    {
+        "alert_id": "A013",
+        "location": "aundh",
+        "event_type": "traffic_emission",
+        "severity": "med",
+        "emission_multiplier": 1.5,
+        "entities": [
+            {
+                "text": "traffic",
+                "label": "EVENT"
+            },
+            {
+                "text": "aundh",
+                "label": "LOCATION"
+            }
+        ],
+        "duration_hrs": 2
+    },
+    {
+        "alert_id": "A014",
+        "location": "katraj",
+        "event_type": "fire",
+        "severity": "low",
+        "emission_multiplier": 1.2,
+        "entities": [
+            {
+                "text": "garbage fire",
+                "label": "EVENT"
+            },
+            {
+                "text": "katraj",
+                "label": "LOCATION"
+            }
+        ],
+        "duration_hrs": 2
+    },
+    {
+        "alert_id": "A015",
+        "location": "pimple saudagar",
+        "event_type": "construction_dust",
+        "severity": "low",
+        "emission_multiplier": 1.2,
+        "entities": [
+            {
+                "text": "construction",
+                "label": "EVENT"
+            },
+            {
+                "text": "pimple saudagar",
+                "label": "LOCATION"
+            }
+        ],
+        "duration_hrs": 2
+    },
+    {
+        "alert_id": "A016",
+        "location": "camp",
+        "event_type": "traffic_emission",
+        "severity": "high",
+        "emission_multiplier": 2.0,
+        "entities": [
+            {
+                "text": "vehicle emissions",
+                "label": "EVENT"
+            },
+            {
+                "text": "camp",
+                "label": "LOCATION"
+            }
+        ],
+        "duration_hrs": 2
+    },
+    {
+        "alert_id": "A017",
+        "location": "ranjangaon",
+        "event_type": "air_pollution",
+        "severity": "low",
+        "emission_multiplier": 1.2,
+        "entities": [
+            {
+                "text": "ranjangaon",
+                "label": "LOCATION"
+            }
+        ],
+        "duration_hrs": 2
+    },
+    {
+        "alert_id": "A018",
+        "location": "viman nagar",
+        "event_type": "air_pollution",
+        "severity": "med",
+        "emission_multiplier": 1.5,
+        "entities": [
+            {
+                "text": "viman nagar",
+                "label": "LOCATION"
+            }
+        ],
+        "duration_hrs": 2
+    },
+    {
+        "alert_id": "A019",
+        "location": "Unknown",
+        "event_type": "fire",
+        "severity": "low",
+        "emission_multiplier": 1.2,
+        "entities": [
+            {
+                "text": "fire",
+                "label": "EVENT"
+            }
+        ],
+        "duration_hrs": 2
+    },
+    {
+        "alert_id": "A020",
+        "location": "deccan",
+        "event_type": "traffic_emission",
+        "severity": "low",
+        "emission_multiplier": 1.2,
+        "entities": [
+            {
+                "text": "traffic",
+                "label": "EVENT"
+            },
+            {
+                "text": "deccan",
+                "label": "LOCATION"
+            }
+        ],
+        "duration_hrs": 2
+    },
+    {
+        "alert_id": "A021",
+        "location": "kurla",
+        "event_type": "traffic_emission",
+        "severity": "high",
+        "emission_multiplier": 2.0,
+        "entities": [
+            {
+                "text": "kurla",
+                "label": "LOCATION"
+            },
+            {
+                "text": "traffic",
+                "label": "EVENT"
+            }
+        ],
+        "duration_hrs": 2
+    },
+    {
+        "alert_id": "A022",
+        "location": "andheri",
+        "event_type": "industrial_emission",
+        "severity": "high",
+        "emission_multiplier": 2.0,
+        "entities": [
+            {
+                "text": "industrial smoke",
+                "label": "EVENT"
+            },
+            {
+                "text": "andheri",
+                "label": "LOCATION"
+            },
+            {
+                "text": "mumbai",
+                "label": "GPE"
+            }
+        ],
+        "duration_hrs": 2
+    },
+    {
+        "alert_id": "A023",
+        "location": "kharadi",
+        "event_type": "construction_dust",
+        "severity": "low",
+        "emission_multiplier": 1.2,
+        "entities": [
+            {
+                "text": "construction",
+                "label": "EVENT"
+            },
+            {
+                "text": "kharadi",
+                "label": "LOCATION"
+            }
+        ],
+        "duration_hrs": 2
+    },
+    {
+        "alert_id": "A024",
+        "location": "magarpatta",
+        "event_type": "traffic_emission",
+        "severity": "low",
+        "emission_multiplier": 1.2,
+        "entities": [
+            {
+                "text": "vehicle emissions",
+                "label": "EVENT"
+            },
+            {
+                "text": "magarpatta",
+                "label": "LOCATION"
+            }
+        ],
+        "duration_hrs": 2
+    },
+    {
+        "alert_id": "A025",
+        "location": "talegaon",
+        "event_type": "fire",
+        "severity": "high",
+        "emission_multiplier": 2.0,
+        "entities": [
+            {
+                "text": "fire",
+                "label": "EVENT"
+            },
+            {
+                "text": "talegaon",
+                "label": "LOCATION"
+            }
+        ],
+        "duration_hrs": 2
+    },
+    {
+        "alert_id": "A026",
+        "location": "pashan",
+        "event_type": "traffic_emission",
+        "severity": "med",
+        "emission_multiplier": 1.5,
+        "entities": [
+            {
+                "text": "pashan",
+                "label": "LOCATION"
+            },
+            {
+                "text": "traffic",
+                "label": "EVENT"
+            }
+        ],
+        "duration_hrs": 2
+    },
+    {
+        "alert_id": "A027",
+        "location": "dapodi",
+        "event_type": "traffic_emission",
+        "severity": "low",
+        "emission_multiplier": 1.2,
+        "entities": [
+            {
+                "text": "traffic",
+                "label": "EVENT"
+            },
+            {
+                "text": "dapodi",
+                "label": "LOCATION"
+            }
+        ],
+        "duration_hrs": 2
+    },
+    {
+        "alert_id": "A028",
+        "location": "mahape",
+        "event_type": "industrial_emission",
+        "severity": "low",
+        "emission_multiplier": 1.2,
+        "entities": [
+            {
+                "text": "industrial pollution",
+                "label": "EVENT"
+            },
+            {
+                "text": "mahape",
+                "label": "LOCATION"
+            }
+        ],
+        "duration_hrs": 2
+    },
+    {
+        "alert_id": "A029",
+        "location": "bavdhan",
+        "event_type": "construction_dust",
+        "severity": "low",
+        "emission_multiplier": 1.2,
+        "entities": [
+            {
+                "text": "bavdhan",
+                "label": "LOCATION"
+            },
+            {
+                "text": "construction",
+                "label": "EVENT"
+            }
+        ],
+        "duration_hrs": 2
+    },
+    {
+        "alert_id": "A030",
+        "location": "kurkumbh",
+        "event_type": "construction_dust",
+        "severity": "low",
+        "emission_multiplier": 1.2,
+        "entities": [
+            {
+                "text": "kurkumbh",
+                "label": "LOCATION"
+            }
+        ],
+        "duration_hrs": 2
+    }
+]
