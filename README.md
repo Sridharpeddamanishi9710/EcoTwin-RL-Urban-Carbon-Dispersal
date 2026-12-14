@@ -1,4 +1,3 @@
-cat << 'EOF' > README.md
 # EcoTwin: Reinforcement Learning for Urban Carbon Dispersal
 
 **Internship Organization:** Infotact Solutions (Data Science & Machine Learning)  
