@@ -1,0 +1,23 @@
+cat << 'EOF' > .gitignore
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+.ipynb_checkpoints/
+
+# Data & Large Model Artifacts
+data/raw/*.csv
+data/raw/*.parquet
+*.pt
+*.pth
+*.zip
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+EOF
