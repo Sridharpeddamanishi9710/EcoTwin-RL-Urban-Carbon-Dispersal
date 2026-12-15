@@ -45,6 +45,9 @@ patterns = [
     {"label": "LOCATION", "pattern": "Mahape"},
     {"label": "LOCATION", "pattern": "Bavdhan"},
     {"label": "LOCATION", "pattern": "Kurkumbh"},
+    {"label": "LOCATION", "pattern": "railway station"},
+    {"label": "LOCATION", "pattern": "Pune railway station"},
+    {"label": "LOCATION", "pattern": "Pune"},
 
     {"label": "EVENT", "pattern": "traffic"},
     {"label": "EVENT", "pattern": "fire"},
@@ -102,7 +105,10 @@ def extract_event(text):
     }
 
     return {
-        "location": locations[0] if locations else "Unknown",
+        "location": (
+            "Pune" if "pune" in [loc.lower() for loc in locations]
+            else locations[0] if locations else "Unknown"
+        ),
         "event_type": event_type,
         "severity": severity,
         "emission_multiplier": multipliers[severity],

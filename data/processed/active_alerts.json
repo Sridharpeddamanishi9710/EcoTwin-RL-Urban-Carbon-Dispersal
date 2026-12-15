@@ -1,13 +1,17 @@
 [
     {
         "alert_id": "A001",
-        "location": "shivajinagar",
+        "location": "Pune",
         "event_type": "traffic_emission",
         "severity": "high",
         "emission_multiplier": 2.0,
         "entities": [
             {
                 "text": "shivajinagar",
+                "label": "LOCATION"
+            },
+            {
+                "text": "pune",
                 "label": "LOCATION"
             },
             {
@@ -19,7 +23,7 @@
     },
     {
         "alert_id": "A002",
-        "location": "pimpri",
+        "location": "Pune",
         "event_type": "industrial_emission",
         "severity": "high",
         "emission_multiplier": 2.0,
@@ -31,13 +35,17 @@
             {
                 "text": "pimpri",
                 "label": "LOCATION"
+            },
+            {
+                "text": "pune",
+                "label": "LOCATION"
             }
         ],
         "duration_hrs": 2
     },
     {
         "alert_id": "A003",
-        "location": "hinjewadi",
+        "location": "Pune",
         "event_type": "traffic_emission",
         "severity": "low",
         "emission_multiplier": 1.2,
@@ -48,6 +56,10 @@
             },
             {
                 "text": "hinjewadi",
+                "label": "LOCATION"
+            },
+            {
+                "text": "pune",
                 "label": "LOCATION"
             }
         ],
@@ -73,13 +85,17 @@
     },
     {
         "alert_id": "A005",
-        "location": "swargate",
+        "location": "Pune",
         "event_type": "traffic_emission",
         "severity": "high",
         "emission_multiplier": 2.0,
         "entities": [
             {
                 "text": "swargate",
+                "label": "LOCATION"
+            },
+            {
+                "text": "pune",
                 "label": "LOCATION"
             },
             {
@@ -91,13 +107,17 @@
     },
     {
         "alert_id": "A006",
-        "location": "wakad",
+        "location": "Pune",
         "event_type": "construction_dust",
         "severity": "low",
         "emission_multiplier": 1.2,
         "entities": [
             {
                 "text": "wakad",
+                "label": "LOCATION"
+            },
+            {
+                "text": "pune",
                 "label": "LOCATION"
             },
             {
@@ -109,13 +129,17 @@
     },
     {
         "alert_id": "A007",
-        "location": "baner",
+        "location": "Pune",
         "event_type": "construction_dust",
         "severity": "low",
         "emission_multiplier": 1.2,
         "entities": [
             {
                 "text": "baner",
+                "label": "LOCATION"
+            },
+            {
+                "text": "pune",
                 "label": "LOCATION"
             },
             {
@@ -127,7 +151,7 @@
     },
     {
         "alert_id": "A008",
-        "location": "hadapsar",
+        "location": "Pune",
         "event_type": "air_pollution",
         "severity": "low",
         "emission_multiplier": 1.2,
@@ -135,13 +159,17 @@
             {
                 "text": "hadapsar",
                 "label": "LOCATION"
+            },
+            {
+                "text": "pune",
+                "label": "LOCATION"
             }
         ],
         "duration_hrs": 2
     },
     {
         "alert_id": "A009",
-        "location": "bhosari",
+        "location": "Pune",
         "event_type": "air_pollution",
         "severity": "low",
         "emission_multiplier": 1.2,
@@ -149,19 +177,27 @@
             {
                 "text": "bhosari",
                 "label": "LOCATION"
+            },
+            {
+                "text": "pune",
+                "label": "LOCATION"
             }
         ],
         "duration_hrs": 2
     },
     {
         "alert_id": "A010",
-        "location": "kothrud",
+        "location": "Pune",
         "event_type": "traffic_emission",
         "severity": "high",
         "emission_multiplier": 2.0,
         "entities": [
             {
                 "text": "kothrud",
+                "label": "LOCATION"
+            },
+            {
+                "text": "pune",
                 "label": "LOCATION"
             },
             {
@@ -195,7 +231,7 @@
     },
     {
         "alert_id": "A012",
-        "location": "chinchwad",
+        "location": "Pune",
         "event_type": "construction_dust",
         "severity": "low",
         "emission_multiplier": 1.2,
@@ -203,13 +239,17 @@
             {
                 "text": "chinchwad",
                 "label": "LOCATION"
+            },
+            {
+                "text": "pune",
+                "label": "LOCATION"
             }
         ],
         "duration_hrs": 2
     },
     {
         "alert_id": "A013",
-        "location": "aundh",
+        "location": "Pune",
         "event_type": "traffic_emission",
         "severity": "med",
         "emission_multiplier": 1.5,
@@ -221,13 +261,17 @@
             {
                 "text": "aundh",
                 "label": "LOCATION"
+            },
+            {
+                "text": "pune",
+                "label": "LOCATION"
             }
         ],
         "duration_hrs": 2
     },
     {
         "alert_id": "A014",
-        "location": "katraj",
+        "location": "Pune",
         "event_type": "fire",
         "severity": "low",
         "emission_multiplier": 1.2,
@@ -239,13 +283,17 @@
             {
                 "text": "katraj",
                 "label": "LOCATION"
+            },
+            {
+                "text": "pune",
+                "label": "LOCATION"
             }
         ],
         "duration_hrs": 2
     },
     {
         "alert_id": "A015",
-        "location": "pimple saudagar",
+        "location": "Pune",
         "event_type": "construction_dust",
         "severity": "low",
         "emission_multiplier": 1.2,
@@ -257,13 +305,17 @@
             {
                 "text": "pimple saudagar",
                 "label": "LOCATION"
+            },
+            {
+                "text": "pune",
+                "label": "LOCATION"
             }
         ],
         "duration_hrs": 2
     },
     {
         "alert_id": "A016",
-        "location": "camp",
+        "location": "Pune",
         "event_type": "traffic_emission",
         "severity": "high",
         "emission_multiplier": 2.0,
@@ -275,13 +327,17 @@
             {
                 "text": "camp",
                 "label": "LOCATION"
+            },
+            {
+                "text": "pune",
+                "label": "LOCATION"
             }
         ],
         "duration_hrs": 2
     },
     {
         "alert_id": "A017",
-        "location": "ranjangaon",
+        "location": "Pune",
         "event_type": "air_pollution",
         "severity": "low",
         "emission_multiplier": 1.2,
@@ -289,13 +345,17 @@
             {
                 "text": "ranjangaon",
                 "label": "LOCATION"
+            },
+            {
+                "text": "pune",
+                "label": "LOCATION"
             }
         ],
         "duration_hrs": 2
     },
     {
         "alert_id": "A018",
-        "location": "viman nagar",
+        "location": "Pune",
         "event_type": "air_pollution",
         "severity": "med",
         "emission_multiplier": 1.5,
@@ -303,13 +363,17 @@
             {
                 "text": "viman nagar",
                 "label": "LOCATION"
+            },
+            {
+                "text": "pune",
+                "label": "LOCATION"
             }
         ],
         "duration_hrs": 2
     },
     {
         "alert_id": "A019",
-        "location": "Unknown",
+        "location": "Pune",
         "event_type": "fire",
         "severity": "low",
         "emission_multiplier": 1.2,
@@ -317,13 +381,21 @@
             {
                 "text": "fire",
                 "label": "EVENT"
+            },
+            {
+                "text": "railway station",
+                "label": "LOCATION"
+            },
+            {
+                "text": "pune",
+                "label": "LOCATION"
             }
         ],
         "duration_hrs": 2
     },
     {
         "alert_id": "A020",
-        "location": "deccan",
+        "location": "Pune",
         "event_type": "traffic_emission",
         "severity": "low",
         "emission_multiplier": 1.2,
@@ -334,6 +406,10 @@
             },
             {
                 "text": "deccan",
+                "label": "LOCATION"
+            },
+            {
+                "text": "pune",
                 "label": "LOCATION"
             }
         ],
@@ -381,7 +457,7 @@
     },
     {
         "alert_id": "A023",
-        "location": "kharadi",
+        "location": "Pune",
         "event_type": "construction_dust",
         "severity": "low",
         "emission_multiplier": 1.2,
@@ -393,13 +469,17 @@
             {
                 "text": "kharadi",
                 "label": "LOCATION"
+            },
+            {
+                "text": "pune",
+                "label": "LOCATION"
             }
         ],
         "duration_hrs": 2
     },
     {
         "alert_id": "A024",
-        "location": "magarpatta",
+        "location": "Pune",
         "event_type": "traffic_emission",
         "severity": "low",
         "emission_multiplier": 1.2,
@@ -411,13 +491,17 @@
             {
                 "text": "magarpatta",
                 "label": "LOCATION"
+            },
+            {
+                "text": "pune",
+                "label": "LOCATION"
             }
         ],
         "duration_hrs": 2
     },
     {
         "alert_id": "A025",
-        "location": "talegaon",
+        "location": "Pune",
         "event_type": "fire",
         "severity": "high",
         "emission_multiplier": 2.0,
@@ -429,19 +513,27 @@
             {
                 "text": "talegaon",
                 "label": "LOCATION"
+            },
+            {
+                "text": "pune",
+                "label": "LOCATION"
             }
         ],
         "duration_hrs": 2
     },
     {
         "alert_id": "A026",
-        "location": "pashan",
+        "location": "Pune",
         "event_type": "traffic_emission",
         "severity": "med",
         "emission_multiplier": 1.5,
         "entities": [
             {
                 "text": "pashan",
+                "label": "LOCATION"
+            },
+            {
+                "text": "pune",
                 "label": "LOCATION"
             },
             {
@@ -453,7 +545,7 @@
     },
     {
         "alert_id": "A027",
-        "location": "dapodi",
+        "location": "Pune",
         "event_type": "traffic_emission",
         "severity": "low",
         "emission_multiplier": 1.2,
@@ -464,6 +556,10 @@
             },
             {
                 "text": "dapodi",
+                "label": "LOCATION"
+            },
+            {
+                "text": "pune",
                 "label": "LOCATION"
             }
         ],
@@ -489,13 +585,17 @@
     },
     {
         "alert_id": "A029",
-        "location": "bavdhan",
+        "location": "Pune",
         "event_type": "construction_dust",
         "severity": "low",
         "emission_multiplier": 1.2,
         "entities": [
             {
                 "text": "bavdhan",
+                "label": "LOCATION"
+            },
+            {
+                "text": "pune",
                 "label": "LOCATION"
             },
             {
@@ -507,13 +607,17 @@
     },
     {
         "alert_id": "A030",
-        "location": "kurkumbh",
+        "location": "Pune",
         "event_type": "construction_dust",
         "severity": "low",
         "emission_multiplier": 1.2,
         "entities": [
             {
                 "text": "kurkumbh",
+                "label": "LOCATION"
+            },
+            {
+                "text": "pune",
                 "label": "LOCATION"
             }
         ],
