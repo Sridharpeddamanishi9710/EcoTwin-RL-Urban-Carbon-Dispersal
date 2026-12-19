@@ -1,0 +1,14 @@
+zone_id,zone_name,zone_type,lat,lon,base_co2_ppm,emission_rate,green_capacity
+Z01,Peenya Industrial Estate,Industrial,13.0285,77.5197,468.0,25.0,0.2
+Z02,Yeshwanthpur Industrial Belt,Industrial,13.0239,77.5509,458.0,18.0,0.3
+Z03,Majestic Transit Hub,Transit Hub,12.9774,77.5726,455.0,14.0,0.3
+Z04,MG Road Commercial District,Commercial,12.9756,77.6068,446.0,10.5,0.5
+Z05,Whitefield Tech Corridor,Commercial,12.9698,77.75,442.0,9.0,0.6
+Z06,Electronic City,Industrial,12.8452,77.6602,462.0,22.0,0.4
+Z07,Silk Board Junction,Transit Hub,12.9172,77.6228,458.0,13.0,0.3
+Z08,Koramangala,Residential,12.9352,77.6245,434.0,5.5,1.0
+Z09,Jayanagar,Residential,12.925,77.5938,432.0,4.8,1.2
+Z10,Hebbal,Residential,13.0358,77.597,436.0,5.0,1.0
+Z11,Cubbon Park,Green Park,12.9763,77.5929,421.0,0.6,7.5
+Z12,Lalbagh Botanical Garden,Green Park,12.9507,77.5848,420.0,0.5,6.5
+Z13,Indiranagar,Residential,12.9784,77.6408,438.0,6.0,0.9
