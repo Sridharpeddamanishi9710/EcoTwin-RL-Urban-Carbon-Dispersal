@@ -1,0 +1,119 @@
+[
+    {
+        "alert_id": "B001",
+        "location": "Peenya Industrial Estate",
+        "event_type": "industrial_emission",
+        "severity": "high",
+        "emission_multiplier": 2.0,
+        "duration_hrs": 3,
+        "zone_id": "Z01"
+    },
+    {
+        "alert_id": "B002",
+        "location": "Yeshwanthpur Industrial Belt",
+        "event_type": "air_pollution",
+        "severity": "high",
+        "emission_multiplier": 1.8,
+        "duration_hrs": 2,
+        "zone_id": "Z02"
+    },
+    {
+        "alert_id": "B003",
+        "location": "Majestic Transit Hub",
+        "event_type": "traffic_congestion",
+        "severity": "med",
+        "emission_multiplier": 1.5,
+        "duration_hrs": 2,
+        "zone_id": "Z03"
+    },
+    {
+        "alert_id": "B004",
+        "location": "MG Road Commercial District",
+        "event_type": "traffic_pollution",
+        "severity": "med",
+        "emission_multiplier": 1.4,
+        "duration_hrs": 2,
+        "zone_id": "Z04"
+    },
+    {
+        "alert_id": "B005",
+        "location": "Whitefield Tech Corridor",
+        "event_type": "air_pollution",
+        "severity": "low",
+        "emission_multiplier": 1.2,
+        "duration_hrs": 1,
+        "zone_id": "Z05"
+    },
+    {
+        "alert_id": "B006",
+        "location": "Electronic City",
+        "event_type": "industrial_emission",
+        "severity": "high",
+        "emission_multiplier": 2.0,
+        "duration_hrs": 4,
+        "zone_id": "Z06"
+    },
+    {
+        "alert_id": "B007",
+        "location": "Silk Board Junction",
+        "event_type": "traffic_congestion",
+        "severity": "high",
+        "emission_multiplier": 1.8,
+        "duration_hrs": 3,
+        "zone_id": "Z07"
+    },
+    {
+        "alert_id": "B008",
+        "location": "Koramangala",
+        "event_type": "air_pollution",
+        "severity": "med",
+        "emission_multiplier": 1.4,
+        "duration_hrs": 2,
+        "zone_id": "Z08"
+    },
+    {
+        "alert_id": "B009",
+        "location": "Jayanagar",
+        "event_type": "air_pollution",
+        "severity": "low",
+        "emission_multiplier": 1.2,
+        "duration_hrs": 1,
+        "zone_id": "Z09"
+    },
+    {
+        "alert_id": "B010",
+        "location": "Hebbal",
+        "event_type": "traffic_pollution",
+        "severity": "med",
+        "emission_multiplier": 1.5,
+        "duration_hrs": 2,
+        "zone_id": "Z10"
+    },
+    {
+        "alert_id": "B011",
+        "location": "Cubbon Park",
+        "event_type": "environmental_alert",
+        "severity": "low",
+        "emission_multiplier": 1.1,
+        "duration_hrs": 1,
+        "zone_id": "Z11"
+    },
+    {
+        "alert_id": "B012",
+        "location": "Lalbagh Botanical Garden",
+        "event_type": "environmental_alert",
+        "severity": "low",
+        "emission_multiplier": 1.1,
+        "duration_hrs": 1,
+        "zone_id": "Z12"
+    },
+    {
+        "alert_id": "B013",
+        "location": "Indiranagar",
+        "event_type": "air_pollution",
+        "severity": "med",
+        "emission_multiplier": 1.4,
+        "duration_hrs": 2,
+        "zone_id": "Z13"
+    }
+]
