@@ -1,0 +1,171 @@
+{
+    "Z01": {
+        "alert_count": 1,
+        "severity_counts": {
+            "low": 0,
+            "med": 0,
+            "high": 1
+        },
+        "event_types": [
+            "industrial_emission"
+        ],
+        "total_duration_hrs": 3,
+        "average_emission_multiplier": 2.0
+    },
+    "Z02": {
+        "alert_count": 1,
+        "severity_counts": {
+            "low": 0,
+            "med": 0,
+            "high": 1
+        },
+        "event_types": [
+            "air_pollution"
+        ],
+        "total_duration_hrs": 2,
+        "average_emission_multiplier": 1.8
+    },
+    "Z03": {
+        "alert_count": 1,
+        "severity_counts": {
+            "low": 0,
+            "med": 1,
+            "high": 0
+        },
+        "event_types": [
+            "traffic_congestion"
+        ],
+        "total_duration_hrs": 2,
+        "average_emission_multiplier": 1.5
+    },
+    "Z04": {
+        "alert_count": 1,
+        "severity_counts": {
+            "low": 0,
+            "med": 1,
+            "high": 0
+        },
+        "event_types": [
+            "traffic_pollution"
+        ],
+        "total_duration_hrs": 2,
+        "average_emission_multiplier": 1.4
+    },
+    "Z05": {
+        "alert_count": 1,
+        "severity_counts": {
+            "low": 1,
+            "med": 0,
+            "high": 0
+        },
+        "event_types": [
+            "air_pollution"
+        ],
+        "total_duration_hrs": 1,
+        "average_emission_multiplier": 1.2
+    },
+    "Z06": {
+        "alert_count": 1,
+        "severity_counts": {
+            "low": 0,
+            "med": 0,
+            "high": 1
+        },
+        "event_types": [
+            "industrial_emission"
+        ],
+        "total_duration_hrs": 4,
+        "average_emission_multiplier": 2.0
+    },
+    "Z07": {
+        "alert_count": 1,
+        "severity_counts": {
+            "low": 0,
+            "med": 0,
+            "high": 1
+        },
+        "event_types": [
+            "traffic_congestion"
+        ],
+        "total_duration_hrs": 3,
+        "average_emission_multiplier": 1.8
+    },
+    "Z08": {
+        "alert_count": 1,
+        "severity_counts": {
+            "low": 0,
+            "med": 1,
+            "high": 0
+        },
+        "event_types": [
+            "air_pollution"
+        ],
+        "total_duration_hrs": 2,
+        "average_emission_multiplier": 1.4
+    },
+    "Z09": {
+        "alert_count": 1,
+        "severity_counts": {
+            "low": 1,
+            "med": 0,
+            "high": 0
+        },
+        "event_types": [
+            "air_pollution"
+        ],
+        "total_duration_hrs": 1,
+        "average_emission_multiplier": 1.2
+    },
+    "Z10": {
+        "alert_count": 1,
+        "severity_counts": {
+            "low": 0,
+            "med": 1,
+            "high": 0
+        },
+        "event_types": [
+            "traffic_pollution"
+        ],
+        "total_duration_hrs": 2,
+        "average_emission_multiplier": 1.5
+    },
+    "Z11": {
+        "alert_count": 1,
+        "severity_counts": {
+            "low": 1,
+            "med": 0,
+            "high": 0
+        },
+        "event_types": [
+            "environmental_alert"
+        ],
+        "total_duration_hrs": 1,
+        "average_emission_multiplier": 1.1
+    },
+    "Z12": {
+        "alert_count": 1,
+        "severity_counts": {
+            "low": 1,
+            "med": 0,
+            "high": 0
+        },
+        "event_types": [
+            "environmental_alert"
+        ],
+        "total_duration_hrs": 1,
+        "average_emission_multiplier": 1.1
+    },
+    "Z13": {
+        "alert_count": 1,
+        "severity_counts": {
+            "low": 0,
+            "med": 1,
+            "high": 0
+        },
+        "event_types": [
+            "air_pollution"
+        ],
+        "total_duration_hrs": 2,
+        "average_emission_multiplier": 1.4
+    }
+}
