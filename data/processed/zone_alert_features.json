@@ -9,7 +9,7 @@
         "event_types": [
             "industrial_emission"
         ],
-        "total_duration_hrs": 3,
+        "total_duration_hrs": 3.0,
         "average_emission_multiplier": 2.0
     },
     "Z02": {
@@ -22,7 +22,7 @@
         "event_types": [
             "air_pollution"
         ],
-        "total_duration_hrs": 2,
+        "total_duration_hrs": 2.0,
         "average_emission_multiplier": 1.8
     },
     "Z03": {
@@ -35,7 +35,7 @@
         "event_types": [
             "traffic_congestion"
         ],
-        "total_duration_hrs": 2,
+        "total_duration_hrs": 2.0,
         "average_emission_multiplier": 1.5
     },
     "Z04": {
@@ -48,7 +48,7 @@
         "event_types": [
             "traffic_pollution"
         ],
-        "total_duration_hrs": 2,
+        "total_duration_hrs": 2.0,
         "average_emission_multiplier": 1.4
     },
     "Z05": {
@@ -61,7 +61,7 @@
         "event_types": [
             "air_pollution"
         ],
-        "total_duration_hrs": 1,
+        "total_duration_hrs": 1.0,
         "average_emission_multiplier": 1.2
     },
     "Z06": {
@@ -74,7 +74,7 @@
         "event_types": [
             "industrial_emission"
         ],
-        "total_duration_hrs": 4,
+        "total_duration_hrs": 4.0,
         "average_emission_multiplier": 2.0
     },
     "Z07": {
@@ -87,7 +87,7 @@
         "event_types": [
             "traffic_congestion"
         ],
-        "total_duration_hrs": 3,
+        "total_duration_hrs": 3.0,
         "average_emission_multiplier": 1.8
     },
     "Z08": {
@@ -100,7 +100,7 @@
         "event_types": [
             "air_pollution"
         ],
-        "total_duration_hrs": 2,
+        "total_duration_hrs": 2.0,
         "average_emission_multiplier": 1.4
     },
     "Z09": {
@@ -113,7 +113,7 @@
         "event_types": [
             "air_pollution"
         ],
-        "total_duration_hrs": 1,
+        "total_duration_hrs": 1.0,
         "average_emission_multiplier": 1.2
     },
     "Z10": {
@@ -126,7 +126,7 @@
         "event_types": [
             "traffic_pollution"
         ],
-        "total_duration_hrs": 2,
+        "total_duration_hrs": 2.0,
         "average_emission_multiplier": 1.5
     },
     "Z11": {
@@ -139,7 +139,7 @@
         "event_types": [
             "environmental_alert"
         ],
-        "total_duration_hrs": 1,
+        "total_duration_hrs": 1.0,
         "average_emission_multiplier": 1.1
     },
     "Z12": {
@@ -152,7 +152,7 @@
         "event_types": [
             "environmental_alert"
         ],
-        "total_duration_hrs": 1,
+        "total_duration_hrs": 1.0,
         "average_emission_multiplier": 1.1
     },
     "Z13": {
@@ -165,7 +165,7 @@
         "event_types": [
             "air_pollution"
         ],
-        "total_duration_hrs": 2,
+        "total_duration_hrs": 2.0,
         "average_emission_multiplier": 1.4
     }
 }

@@ -1,0 +1,9 @@
+{
+    "total_records": 13,
+    "valid_records": 13,
+    "invalid_records": 0,
+    "zones_covered": 13,
+    "zones_with_alerts": 13,
+    "zones_without_alerts": [],
+    "validation_errors": []
+}
