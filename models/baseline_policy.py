@@ -1,53 +1,81 @@
+from collections.abc import Callable
+from pathlib import Path
+import sys
 
-import pandas as pd
+import numpy as np
 
+project_root = str(Path(__file__).resolve().parents[1])
+if project_root not in sys.path:
+    sys.path.insert(0, project_root)
 
-CO2_THRESHOLD = 500
-HIGH_CO2_THRESHOLD = 600
-LOW_WIND_THRESHOLD = 5
-
-
-def baseline_policy(co2_ppm, wind_speed):
-    """
-    Select a simple environmental action using CO2 and wind speed.
-    """
-
-    if co2_ppm >= HIGH_CO2_THRESHOLD and wind_speed < LOW_WIND_THRESHOLD:
-        return "strong_emission_reduction"
-
-    elif co2_ppm >= CO2_THRESHOLD:
-        return "emission_reduction"
-
-    else:
-        return "maintain_current_state"
+from env.ecotwin_env import EcoTwinEnv
 
 
-def evaluate_policy(data):
-    """
-    Apply the baseline policy to every telemetry record.
-    """
+def rule_based_action(obs: np.ndarray, safe_threshold: float = 450.0) -> int:
+    co2 = np.asarray(obs)[:5]
+    highest_co2 = np.max(co2)
 
-    data["recommended_action"] = data.apply(
-        lambda row: baseline_policy(
-            row["co2_ppm"],
-            row["wind_speed"]
-        ),
-        axis=1
+    if highest_co2 <= safe_threshold:
+        return 0
+    if co2[0] == highest_co2:
+        return 2
+    if co2[1] == highest_co2 or co2[2] == highest_co2:
+        return 1
+    return 3
+
+
+def evaluate_policy(
+    policy_fn: Callable[[np.ndarray], int],
+    episodes: int = 5,
+    base_seed: int = 42,
+) -> tuple[float, float, float]:
+    if episodes <= 0:
+        raise ValueError("episodes must be greater than zero")
+
+    episode_rewards = []
+    episode_mean_co2 = []
+    episode_max_co2 = []
+
+    for episode in range(episodes):
+        env = EcoTwinEnv()
+        obs, _ = env.reset(seed=base_seed + episode)
+        total_reward = 0.0
+        step_mean_co2 = []
+        step_max_co2 = []
+        terminated = False
+        truncated = False
+
+        while not (terminated or truncated):
+            action = policy_fn(obs)
+            obs, reward, terminated, truncated, info = env.step(action)
+            total_reward += reward
+            step_mean_co2.append(info["mean_co2"])
+            step_max_co2.append(info["max_co2"])
+
+        episode_rewards.append(total_reward)
+        episode_mean_co2.append(float(np.mean(step_mean_co2)))
+        episode_max_co2.append(float(np.max(step_max_co2)))
+
+    return (
+        float(np.mean(episode_rewards)),
+        float(np.mean(episode_mean_co2)),
+        float(np.mean(episode_max_co2)),
     )
 
-    return data
+
+def _random_action_factory(seed: int) -> Callable[[np.ndarray], int]:
+    rng = np.random.default_rng(seed)
+    return lambda _obs: int(rng.integers(0, 4))
 
 
 if __name__ == "__main__":
+    policies = (
+        ("Random", _random_action_factory(42)),
+        ("Rule-based", rule_based_action),
+    )
 
-    file_path = "data/processed/urban_telemetry.csv"
-
-    telemetry = pd.read_csv(file_path)
-
-    results = evaluate_policy(telemetry)
-
-    print("\nBaseline Policy Results")
-    print(results.to_string(index=False))
-
-    print("\nAction Distribution")
-    print(results["recommended_action"].value_counts())
+    print("Policy evaluation (5 episodes, 24 steps each)")
+    print(f"{'Policy':<12} {'Mean reward':>12} {'Mean CO2':>12} {'Max CO2':>12}")
+    for name, policy in policies:
+        mean_reward, mean_co2, max_co2 = evaluate_policy(policy, episodes=5, base_seed=42)
+        print(f"{name:<12} {mean_reward:>12.2f} {mean_co2:>12.2f} {max_co2:>12.2f}")
