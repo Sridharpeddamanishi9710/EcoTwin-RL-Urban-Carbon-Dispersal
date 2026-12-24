@@ -1,3 +1,4 @@
+
 # EcoTwin: Reinforcement Learning for Urban Carbon Dispersal
 
 **Internship Organization:** Infotact Solutions (Data Science & Machine Learning)  
@@ -20,4 +21,7 @@
 - `api/` – FastAPI backend service
 - `frontend/` – Interactive web dashboard
 - `docs/` – Architecture notes, dataset documentation, and project report
-EOF
+
+## Week 2 Completed
+
+Week 2 environment, PPO training, and policy benchmarking are complete. See the [Week 2 status and benchmark results](docs/week2_status.md) and the [benchmark chart](docs/week2_benchmark.png).
