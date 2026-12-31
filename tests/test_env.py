@@ -1,7 +1,7 @@
-
 import json
 
 import numpy as np
+import pytest
 from gymnasium.utils.env_checker import check_env
 
 from env.ecotwin_env import EcoTwinEnv
@@ -130,3 +130,92 @@ def test_observation_and_action_spaces_remain_unchanged():
 
     assert env.observation_space.shape == (9,)
     assert env.action_space.n == 4
+def test_invalid_multiplier_string_raises_error(tmp_path):
+    """Reject non-numeric emission multipliers."""
+
+    features = create_ppo_features([1.0] * 5)
+    features[0]["average_emission_multiplier"] = "invalid"
+
+    feature_path = tmp_path / "invalid_string.json"
+    feature_path.write_text(json.dumps(features), encoding="utf-8")
+
+    with pytest.raises(ValueError):
+        EcoTwinEnv(nlp_features_path=feature_path)
+
+
+def test_missing_multiplier_key_raises_error(tmp_path):
+    """Reject records without an emission multiplier."""
+
+    features = create_ppo_features([1.0] * 5)
+    del features[0]["average_emission_multiplier"]
+
+    feature_path = tmp_path / "missing_multiplier.json"
+    feature_path.write_text(json.dumps(features), encoding="utf-8")
+
+    with pytest.raises(ValueError):
+        EcoTwinEnv(nlp_features_path=feature_path)
+
+
+def test_duplicate_zone_raises_error(tmp_path):
+    """Reject duplicate PPO zone identifiers."""
+
+    features = create_ppo_features([1.0] * 5)
+    features[1]["ppo_zone"] = "PPO_Zone_1"
+
+    feature_path = tmp_path / "duplicate_zone.json"
+    feature_path.write_text(json.dumps(features), encoding="utf-8")
+
+    with pytest.raises(ValueError):
+        EcoTwinEnv(nlp_features_path=feature_path)
+
+
+def test_nan_multiplier_raises_error(tmp_path):
+    """Reject NaN emission multipliers."""
+
+    features = create_ppo_features([1.0] * 5)
+    features[0]["average_emission_multiplier"] = float("nan")
+
+    feature_path = tmp_path / "nan_multiplier.json"
+    feature_path.write_text(json.dumps(features), encoding="utf-8")
+
+    with pytest.raises(ValueError):
+        EcoTwinEnv(nlp_features_path=feature_path)
+
+
+def test_infinite_multiplier_raises_error(tmp_path):
+    """Reject infinite emission multipliers."""
+
+    features = create_ppo_features([1.0] * 5)
+    features[0]["average_emission_multiplier"] = float("inf")
+
+    feature_path = tmp_path / "infinite_multiplier.json"
+    feature_path.write_text(json.dumps(features), encoding="utf-8")
+
+    with pytest.raises(ValueError):
+        EcoTwinEnv(nlp_features_path=feature_path)
+
+
+def test_zero_multiplier_raises_error(tmp_path):
+    """Reject zero emission multipliers."""
+
+    features = create_ppo_features([1.0] * 5)
+    features[0]["average_emission_multiplier"] = 0
+
+    feature_path = tmp_path / "zero_multiplier.json"
+    feature_path.write_text(json.dumps(features), encoding="utf-8")
+
+    with pytest.raises(ValueError):
+        EcoTwinEnv(nlp_features_path=feature_path)
+
+
+def test_negative_multiplier_raises_error(tmp_path):
+    """Reject negative emission multipliers."""
+
+    features = create_ppo_features([1.0] * 5)
+    features[0]["average_emission_multiplier"] = -1.0
+
+    feature_path = tmp_path / "negative_multiplier.json"
+    feature_path.write_text(json.dumps(features), encoding="utf-8")
+
+    with pytest.raises(ValueError):
+        EcoTwinEnv(nlp_features_path=feature_path)
