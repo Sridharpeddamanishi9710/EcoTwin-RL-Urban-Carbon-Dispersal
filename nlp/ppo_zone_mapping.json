@@ -1,0 +1,22 @@
+﻿{
+    "PPO_Zone_1": {
+        "zone_type": "Industrial",
+        "source_zones": ["Z01", "Z02", "Z06"]
+    },
+    "PPO_Zone_2": {
+        "zone_type": "Transit Hub",
+        "source_zones": ["Z03", "Z07"]
+    },
+    "PPO_Zone_3": {
+        "zone_type": "Commercial",
+        "source_zones": ["Z04", "Z05"]
+    },
+    "PPO_Zone_4": {
+        "zone_type": "Residential",
+        "source_zones": ["Z08", "Z09", "Z10", "Z13"]
+    },
+    "PPO_Zone_5": {
+        "zone_type": "Green Park",
+        "source_zones": ["Z11", "Z12"]
+    }
+}
