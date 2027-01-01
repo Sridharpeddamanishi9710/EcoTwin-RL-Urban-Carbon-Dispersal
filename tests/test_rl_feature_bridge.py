@@ -114,7 +114,7 @@ class TestRLFeatureBridge(unittest.TestCase):
 
         self.assertEqual(defaults["alert_count"], 0)
         self.assertEqual(defaults["total_duration_hrs"], 0.0)
-
+        self.assertEqual(defaults["average_emission_multiplier"], 1.0)
 
 if __name__ == "__main__":
     unittest.main()

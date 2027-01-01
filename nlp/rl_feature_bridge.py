@@ -36,7 +36,7 @@ def default_alert_features():
         },
         "event_types": [],
         "total_duration_hrs": 0.0,
-        "average_emission_multiplier": 0.0
+        "average_emission_multiplier": 1.0
     }
 
 
